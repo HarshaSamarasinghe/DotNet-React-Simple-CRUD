@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "U3YykPkK8Bg=",
+  "dgSpecHash": "/K4UoQcdLog=",
   "success": true,
-  "projectFilePath": "E:\\Software Projects\\Laravel-React-Simple-CRUD\\ProductAPI\\ProductAPI.csproj",
+  "projectFilePath": "E:\\Software Projects\\DotNet-React-Simple-CRUD\\ProductAPI\\ProductAPI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\User\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\User\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",

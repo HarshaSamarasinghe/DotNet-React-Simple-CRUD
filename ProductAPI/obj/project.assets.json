@@ -3167,11 +3167,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\Software Projects\\Laravel-React-Simple-CRUD\\ProductAPI\\ProductAPI.csproj",
+      "projectUniqueName": "E:\\Software Projects\\DotNet-React-Simple-CRUD\\ProductAPI\\ProductAPI.csproj",
       "projectName": "ProductAPI",
-      "projectPath": "E:\\Software Projects\\Laravel-React-Simple-CRUD\\ProductAPI\\ProductAPI.csproj",
+      "projectPath": "E:\\Software Projects\\DotNet-React-Simple-CRUD\\ProductAPI\\ProductAPI.csproj",
       "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-      "outputPath": "E:\\Software Projects\\Laravel-React-Simple-CRUD\\ProductAPI\\obj\\",
+      "outputPath": "E:\\Software Projects\\DotNet-React-Simple-CRUD\\ProductAPI\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
